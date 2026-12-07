@@ -1,6 +1,6 @@
 ---
 name: reply-handler
-description: Use when a prospect replies to outreach -- classifies the reply (interested, soft interest, objection, not now, wrong person, question, hard no, out of office), reads what they really mean, and drafts 2-3 short responses plus the next step. Reads the thread from the lemlist inbox or from pasted text. Say "handle this reply" or "what do I answer <name>".
+description: Use when a prospect replies to outreach. Classifies the reply (interested, soft interest, objection, not now, wrong person, question, hard no, out of office), reads what they really mean, and drafts 2-3 short responses plus the next step. Reads the thread from the lemlist inbox or from pasted text. Say "handle this reply" or "what do I answer <name>".
 ---
 
 # Reply handler
@@ -47,5 +47,6 @@ A pasted reply, or a prospect name. With a name, find the contact in lemlist (`s
 
 ## Rules
 
+- Drafts follow "Write like a person" in `docs/daniel-voice.md`.
 - Nothing is sent from this skill. Daniel approves the exact text, and it is sent from his account in lemlist or his mail client.
 - A hard no or unsubscribe gets no further outreach. Suggest adding them to the lemlist unsubscribe list and wait for approval.

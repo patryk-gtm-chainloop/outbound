@@ -34,5 +34,5 @@ A request that spans several rows runs them in order: `research-company` -> `res
 - **Never invent facts.** Proof points, customer names and numbers come only from the business context or the user. Mark each claim about a prospect as verified (with its source) or inferred.
 - **lemlist:** build campaigns as drafts. Never launch a campaign, add leads, or send a message without the user's explicit yes to that exact action. A yes to the copy is not a yes to adding leads.
 - **Credits:** before any lemlist call that spends credits (enrichment, find email, find phone), state the maximum cost and wait for a yes.
-- **Writing style:** Daniel's voice per `docs/daniel-voice.md`. No em dashes or en dashes, plain words, short sentences, no emojis in outreach copy.
+- **Writing style:** Daniel's voice per `docs/daniel-voice.md`. It must read as written by a person: no em, en or double dashes, no "it's not X, it's Y" frames, simple words, sentences of mixed length joined with commas where natural, no abbreviation the reader may not know, capitals only where they belong, no emojis.
 - **Language:** write in the prospect's language when known, otherwise in the user's language.

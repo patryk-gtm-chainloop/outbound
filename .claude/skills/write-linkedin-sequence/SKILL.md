@@ -1,6 +1,6 @@
 ---
 name: write-linkedin-sequence
-description: Use to write a LinkedIn outreach sequence for a prospect or persona -- the connection request note, the first DM after they accept, and the follow-up DM in two versions (they replied, or no reply). Optional engagement touch before the invite. Say "write a LinkedIn sequence for <person>" or "connection note for <LinkedIn URL>".
+description: Use to write a LinkedIn outreach sequence for a prospect or persona. Writes the connection request note, the first DM after they accept, and the follow-up DM in two versions (they replied, or no reply). Optional engagement touch before the invite. Say "write a LinkedIn sequence for <person>" or "connection note for <LinkedIn URL>".
 ---
 
 # Write LinkedIn sequence
@@ -15,7 +15,7 @@ Same as `write-email-sequence`: who (person or persona), angle, seniority. Also:
 
 1. **Load our context.** Call lemlist `get_business_context`. Read `docs/daniel-voice.md` and write as Daniel, first person. The messages go out from his profile, so they must read like him and fit what his profile and recent posts say.
 2. **Pick the signal.** Use a post, role change, event or company trigger from `research-person` or `research-company`. With no signal, use a tension common to the role and say so.
-3. **Write the touches.**
+3. **Write the touches.** Follow "Write like a person" in `docs/daniel-voice.md`.
 
    | Touch | When | Job | Limits |
    |---|---|---|---|

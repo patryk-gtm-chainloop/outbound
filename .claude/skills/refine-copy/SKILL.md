@@ -1,6 +1,6 @@
 ---
 name: refine-copy
-description: Use to audit and fix any outreach copy -- cold emails, follow-ups, LinkedIn notes and DMs, whole sequences. Runs a pass/fail checklist (length, opener, ask, subject, jargon, flattery, fake personalization, AI tells, dashes), quotes what fails, and rewrites only the failing parts. The writing skills run it as their last step. Say "refine this", "audit this email", or "unslop this".
+description: Use to audit and fix any outreach copy, such as cold emails, follow-ups, LinkedIn notes and DMs, whole sequences. Runs a pass/fail checklist (length, opener, ask, subject, jargon, flattery, fake personalization, AI tells, dashes), quotes what fails, and rewrites only the failing parts. The writing skills run it as their last step. Say "refine this", "audit this email", or "unslop this".
 ---
 
 # Refine copy
@@ -23,14 +23,17 @@ Audit first, then rewrite. Do not ask for context before the audit; infer it fro
    | 6 | Fake personalization | No guessed facts dressed as research ("as a VP you must..."). No variable that may be empty without a fallback. |
    | 7 | Proof | Every number, customer name and outcome comes from the lemlist business context or the user. Anything else is removed. |
    | 8 | Jargon | None of: leverage, synergy, cutting-edge, seamless(ly), robust, game-changer, revolutionary, holistic, best-in-class, world-class, empower, unlock, streamline, next-level, transform(ative), supercharge. |
-   | 9 | AI tells | None of: delve, crucial, pivotal, landscape, tapestry, testament, underscore, foster, showcase, "not just X but Y", forced lists of three, "In today's fast-paced world", "I hope this helps", "-ing" filler phrases ("ensuring...", "highlighting..."). |
-   | 10 | Punctuation | No em dashes or en dashes. No colons used as connectors mid-sentence. No emojis. At most one exclamation mark per message, only on a thanks or greeting line. Straight quotes. |
+   | 9 | AI tells | None of: delve, crucial, pivotal, landscape, tapestry, testament, underscore, foster, showcase, contrast frames ("it's not X, it's Y", "this isn't just A, it's B", "not just X but Y", "not only X but also Y"), a question the next sentence answers ("The result?"), forced lists of three, "In today's fast-paced world", "I hope this helps", "-ing" filler phrases ("ensuring...", "highlighting..."). |
+   | 10 | Punctuation | No em dashes, en dashes or double dashes ("--"). No colons used as connectors mid-sentence. No emojis. At most one exclamation mark per message, only on a thanks or greeting line. Straight quotes. |
    | 11 | Weak phrases | None of: just checking in, following up, circling back, bumping this, touching base, I believe, I think, I wanted to reach out. |
-   | 12 | Read aloud | Sounds like one person writing to another. Short sentences, one idea each. |
+   | 12 | Read aloud | Sounds natural spoken, like one person talking to another. Sentence lengths vary. No run of three or more short sentences in a row; join thoughts with a comma or "and", "but", "so" where a person would. |
+   | 12a | Simple words | The word a person would say: "use" not "utilize", "help" not "facilitate", "about" not "regarding". No elegant word where a plain one is more natural. |
+   | 12b | Abbreviations | Every abbreviation is one the whole audience uses daily, or it is spelled out. No "w/", "e.g.", "i.e.", no internal names of motions or angles. |
+   | 12c | Capitals | Only sentence starts, real names and real abbreviations. No title case, no capitalized concepts, no all-capitals emphasis. Project and bug names as their community writes them (Java4shell or openjdk, never "Java4Shell"). |
    | 13 | Sequence (if several) | Each message has a new angle and a different CTA type. No message repeats an earlier one. |
    | 14 | Daniel test | First person, founder to peer. Greeting and sign-off match the voice file. No sales-rep phrases ("I'd love to", "reaching out", "touch base", "quick call"). No tagline or feature list. Does not criticize the reader's own product. Would Daniel say it aloud to an engineer he respects? |
 
-   Checks 8, 9 and 11 do not apply inside an approved customer quote from the business context. Quotes stay word for word. The greeting and sign-off do not count toward length.
+   Checks 8, 9, 11 and 12 to 12c do not apply inside an approved customer quote from the business context. Quotes stay word for word. The greeting and sign-off do not count toward length.
 
 3. **Rewrite.** Fix only what failed. Keep the angle, pain and CTA unless they were the problem. A fix must not make the message longer; cut elsewhere if needed. If the copy has no usable angle, say so and ask for one instead of polishing it.
 

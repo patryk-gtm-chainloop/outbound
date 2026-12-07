@@ -38,9 +38,10 @@ Ask only for what is missing, in one message.
    | 4 | +12 | Short breakup in Daniel's words. Make "not now" or "wrong person" easy to say. | His calendar link with "or send me a few times that work", or ask who owns this |
 
 4. **Write each email.**
+   - Follow "Write like a person" in `docs/daniel-voice.md`: no "it's not X, it's Y" frames, no dashes, mixed sentence lengths joined with commas where natural, simple words, no abbreviation the reader may not know, capitals only where they belong.
    - Subject: 2 to 4 words, lowercase, reads like an internal email. Different subject on every email, or `Re:` thread for email 2 if the user prefers threading.
    - Opening line: 10 to 20 words, about them, not a question, does not start with "I", no compliment.
-   - Body: short lines that read on a phone. Each sentence does one job.
+   - Body: short paragraphs that read on a phone, in sentences of mixed length.
    - Length: email 1 max 90 words; emails 2 and 3 max 110; email 4 max 50.
    - Personalization uses lemlist variables: `{{firstName}}`, `{{companyName}}`, plus custom variables such as `{{trigger}}` or `{{icebreaker}}`. List every custom variable used and what goes in it. Never fake personalization for a field that will be empty.
    - Greeting "Hey {{firstName}}," and sign-off "Best," then "Daniel", per the voice file. Neither counts toward the length.
