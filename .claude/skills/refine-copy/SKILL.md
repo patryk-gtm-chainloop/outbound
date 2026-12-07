@@ -16,7 +16,7 @@ Audit first, then rewrite. Do not ask for context before the audit; infer it fro
    | # | Check | Rule |
    |---|---|---|
    | 1 | Length | Email 1 max 90 words; follow-up max 110; breakup max 50; connection note max 200 characters (300 for Premium senders); DM 40-80 words. Body only. |
-   | 2 | Opener | The first line after the greeting is about them or about a finding. Does not start with "I". Is not a question. No "Hope you're well", "My name is". "Thanks for connecting, {{firstName}}!" is allowed only as the opener of the first LinkedIn message after accept. |
+   | 2 | Opener | The first line after the greeting is about them or about a finding. Does not start with "I". Is not a question. No "Hope you're well", "My name is", "Thanks for connecting". |
    | 3 | Ask | One ask only. No meeting ask in email 1. No meeting ask in DM 1 or email 2 either, except in the security context motion, where an offer of work on their public code may name 15 minutes. The ask can be answered in one line. |
    | 4 | Subject (email) | 2-4 words, lowercase, no "quick question", "following up", product name, or exclamation. |
    | 5 | Flattery | No praise without a named, checkable fact ("love what you're building" fails, "saw you hired 3 SREs" passes). |

@@ -21,7 +21,7 @@ Same as `write-email-sequence`: who (person or persona), angle, seniority. Also:
    |---|---|---|---|
    | 0. Engagement (optional) | 1-3 days before invite | Visit the profile, or a real comment on a recent post | Comment adds a view, not praise |
    | 1. Connection note | Day 0 | Give a reason to accept | Max 200 characters (300 only for Premium senders). No pitch, no product, no question about a call. Sending with no note is fine and often works; say which you recommend. |
-   | 2. DM 1 | 1 day after accept | Say why he reached out, with one finding from our own work | 40-70 words. May open "Thanks for connecting, {{firstName}}!". No pitch and no feature list. Ends with one genuine question, or an offer to show or run something. The offer may name 15 minutes only in the security context motion. |
+   | 2. DM 1 | 1 day after accept | Say why he reached out, with one finding from our own work | 40-70 words. Opens on the finding or an observation about them. No pitch and no feature list. Ends with one genuine question, or an offer to show or run something. The offer may name 15 minutes only in the security context motion. |
    | 3a. DM 2 (they replied) | Within 24h of reply | Build on what they said, offer something concrete | 40-80 words. A soft call suggestion with a scheduling link is fine. |
    | 3b. DM 2 (no reply) | 3-5 days after DM 1 | Fresh angle, give value with no strings | 40-80 words. Do not mention DM 1. Softest possible CTA. |
 
@@ -45,7 +45,7 @@ Notes: <angle of each touch; one thing to A/B test>
 
 ## Rules
 
-- Never "I saw your profile and thought..." or "I wanted to reach out because...". "Thanks for connecting" is fine once, as the opener of DM 1.
+- Never "Thanks for connecting!", "I saw your profile and thought...", or "I wanted to reach out because...".
 - One question per message at most.
 - No emojis, no links in the connection note.
 - Never invent a mutual connection, event or post.
