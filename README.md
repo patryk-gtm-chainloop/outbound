@@ -27,3 +27,17 @@ Rules shared by every skill are in `CLAUDE.md`.
 ## Credits
 
 Some skills adapt ideas from [GTM Club skills](https://github.com/vicfromthegtmclub/gtmskills) (by lemlist) and from Chainloop's internal brain skills. They are rewritten, not copied.
+
+## Glossary
+
+Moved here from the lemlist business context to stay under its 40,000 character limit.
+
+- **Attestation:** a signed statement about what happened in a build. The unit of evidence.
+- **SBOM:** the parts list of a piece of software.
+- **CBOM:** Cryptography Bill of Materials. Every algorithm, key length and location in a build.
+- **PQC:** post-quantum cryptography. Algorithms that resist quantum attacks (ML-KEM, ML-DSA, SLH-DSA), replacing RSA and elliptic-curve.
+- **Policy as code:** rules written as code (Rego), versioned and enforced automatically.
+- **AI coding agent / MCP server:** tools such as Copilot, Cursor or Claude Code that write code, and the connectors that give them access to systems.
+- **Security context:** a map of a repository's past security fixes, used to find where the next bug is likely.
+- **CRA:** EU Cyber Resilience Act. Security rules for products with digital elements sold in the EU.
+- **DORA:** EU Digital Operational Resilience Act. ICT risk rules for financial entities.
