@@ -1,16 +1,30 @@
-# Outbound
+# Chainloop outbound
 
-Skills that research people and companies and write cold email and LinkedIn sequences. The skills live in `.claude/skills/`.
+This project is for Chainloop outbound: account research, sequence writing and lemlist campaigns. The skills live in `.claude/skills/`.
+
+## Business context first
+
+Before any research or copy, call lemlist `get_business_context`. It is the only source for positioning, ICPs, motions, angles, copy rules and claim rules. Read it fresh in every conversation; do not work from memory of it, and do not copy it into this repo. Where it conflicts with a rule in a skill, the business context wins. If it is empty, stop and ask for the missing facts.
+
+## Which skill to use
+
+| When the request is about | Use | Notes |
+|---|---|---|
+| A company: "research X", "is X a fit", a domain or company name | `research-company` | Check HubSpot first. Stop if the company is a customer or has an open deal, and say so. |
+| A person: a LinkedIn URL, a name plus company, "find an angle for" | `research-person` | Run `research-company` first if there is no brief for their company yet. |
+| Cold emails: a sequence, a first touch, a follow-up | `write-email-sequence` | Needs an angle. If there is no research in the conversation, research first. |
+| LinkedIn: connection note, DMs, a LinkedIn sequence | `write-linkedin-sequence` | Same as above. |
+| Any outreach text, written here or pasted: "refine", "audit", "unslop" | `refine-copy` | Always the last pass before copy is shown, including copy written outside the writing skills. |
+| A prospect replied | `reply-handler` | Drafts only. |
+| Putting a sequence or leads into lemlist | `push-to-lemlist` | Drafts only, see lemlist rules below. |
+
+A request that spans several rows runs them in order: `research-company` -> `research-person` -> `write-email-sequence` / `write-linkedin-sequence` -> `refine-copy` -> `push-to-lemlist`. Use the skill even when the request does not name it. Do not write research briefs or outreach copy freehand.
 
 ## Rules for every skill
 
-- **Business context comes from lemlist.** Before writing or scoring anything, read the team's business context with the lemlist `get_business_context` tool. It holds what we sell, the ICP, personas, value props and proof points. Do not copy that context into this repo. If it is empty, say so and ask the user for the missing facts. Do not guess them.
-- **Never invent facts.** Use only proof points, customer names and numbers from the business context or the user. Mark every claim about a prospect as verified (with its source) or inferred. A claim with no source is not used.
-- **Nothing goes out without approval.** Show the exact text and wait for an explicit "go" before anything sends, launches or writes to lemlist. Drafts are fine.
-- **Credits cost money.** Before any lemlist call that spends credits (enrichment, find email, find phone), state the maximum cost and wait for a yes.
-- **Writing style:** no em dashes or en dashes, plain words, short sentences, no emojis in outreach copy. `refine-copy` is the last pass on every message.
+- **One angle per message.** Never stack two pains or two asks.
+- **Never invent facts.** Proof points, customer names and numbers come only from the business context or the user. Mark each claim about a prospect as verified (with its source) or inferred.
+- **lemlist:** build campaigns as drafts. Never launch a campaign, add leads, or send a message without the user's explicit yes to that exact action. A yes to the copy is not a yes to adding leads.
+- **Credits:** before any lemlist call that spends credits (enrichment, find email, find phone), state the maximum cost and wait for a yes.
+- **Writing style:** no em dashes or en dashes, plain words, short sentences, no emojis in outreach copy.
 - **Language:** write in the prospect's language when known, otherwise in the user's language.
-
-## Flow
-
-`research-company` -> `research-person` -> `write-email-sequence` / `write-linkedin-sequence` (each ends with `refine-copy`) -> `push-to-lemlist`. Replies go to `reply-handler`. Each skill also works on its own.
