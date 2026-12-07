@@ -21,7 +21,6 @@ Built from his LinkedIn posts and his lemlist campaigns of November and December
 7. **Offers to do the work, not to give a demo.** "Want me to run it on {{repo}}?" "Send me a public repo and I'll have a look."
 8. **Ends on a real question or a plain offer.** "Are you keeping your agent sessions today, or letting them disappear?"
 9. **Uses contractions.** can't, it's, you'll, I'll.
-10. **Warm in one line, never in every line.** "Thanks for connecting, {{firstName}}!" "Thought you'd find this useful." "Last one from me, I promise. If it's not for you, no worries at all."
 
 His words: session, agent, spec, ship, signal, repo, fix history, guardrails, software factory, open source. Plain verbs: read, run, find, keep, show, send.
 
