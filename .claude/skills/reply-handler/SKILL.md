@@ -13,7 +13,7 @@ A pasted reply, or a prospect name. With a name, find the contact in lemlist (`s
 
 ## Steps
 
-1. **Load our context.** Call lemlist `get_business_context` for answers to product questions, proof points and the scheduling link if present. Never invent pricing, features or customers; if the answer is not in the context, say what is missing and leave a placeholder.
+1. **Load our context.** Call lemlist `get_business_context` for answers to product questions and proof points. Read `docs/daniel-voice.md`: the reply arrived in Daniel's inbox or LinkedIn and the answer goes out as him, with his calendar link from that file. Never invent pricing, features or customers; if the answer is not in the context, say what is missing and leave a placeholder.
 2. **Classify:**
 
    | Type | Example | Response strategy |
@@ -47,5 +47,5 @@ A pasted reply, or a prospect name. With a name, find the contact in lemlist (`s
 
 ## Rules
 
-- Nothing is sent from this skill. To send, the user approves the exact text and sends it from lemlist or their mail client.
+- Nothing is sent from this skill. Daniel approves the exact text, and it is sent from his account in lemlist or his mail client.
 - A hard no or unsubscribe gets no further outreach. Suggest adding them to the lemlist unsubscribe list and wait for approval.

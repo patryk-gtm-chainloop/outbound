@@ -12,7 +12,7 @@ A small set of Claude skills to research prospects and write outbound emails and
 | `write-linkedin-sequence` | Write a connection note and the DMs that follow acceptance |
 | `refine-copy` | Audit any email or DM against a checklist and rewrite what fails |
 | `reply-handler` | Classify a prospect reply and draft the answer |
-| `push-to-lemlist` | Create an approved sequence in lemlist as a draft campaign and add the leads |
+| `push-to-lemlist` | Create an approved sequence in lemlist as a draft campaign, with Daniel as sender, and add the leads |
 
 Typical flow: research the company, research the person, write the sequence, refine, push to lemlist.
 
@@ -22,7 +22,7 @@ Typical flow: research the company, research the person, write the sequence, ref
 2. Connect the lemlist MCP connector and make sure the team's business context is filled in lemlist (Settings > Business context).
 3. Ask in plain words, for example "research acme.com", "write a VP email sequence for Jane at Acme", or "push this sequence to lemlist".
 
-Rules shared by every skill are in `CLAUDE.md`.
+Rules shared by every skill are in `CLAUDE.md`. Every message is written as Daniel Liszka; how he writes is in `docs/daniel-voice.md`.
 
 ## Credits
 
