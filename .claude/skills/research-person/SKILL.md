@@ -17,7 +17,7 @@ Any of: a LinkedIn URL, pasted profile text, a screenshot or PDF of the profile,
 2. **Get the profile.**
    - Check lemlist first: `search_contacts` or `search_campaign_leads` by name, email or LinkedIn URL. A People Database search (`lemleads_search`, people mode) by name and company returns title, seniority, department and location for free.
    - LinkedIn pages are mostly behind a login. If the profile text is not available, ask the user to paste the profile, or the About and Activity sections.
-   - Paid LinkedIn enrichment in lemlist costs credits. State the cost and ask first.
+   - Paid LinkedIn enrichment in lemlist costs credits (1 per profile). Run it when the profile is needed and report the credits spent.
 3. **Company context.** If a `research-company` brief exists in this conversation, use it. Otherwise do a quick pass: what the company does and one recent trigger.
 4. **Read the signals**, strongest first:
    - Recent posts, comments and shares: topics, frustrations, tools they evaluate, hiring.

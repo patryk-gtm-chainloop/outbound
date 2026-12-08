@@ -12,7 +12,7 @@ A small set of Claude skills to research prospects and write outbound emails and
 | `write-linkedin-sequence` | Write a connection note and the DMs that follow acceptance |
 | `refine-copy` | Audit any email or DM against a checklist and rewrite what fails |
 | `reply-handler` | Classify a prospect reply and draft the answer |
-| `push-to-lemlist` | Create an approved sequence in lemlist as a draft campaign, with Daniel as sender, and add the leads |
+| `push-to-lemlist` | A draft lemlist campaign from approved copy. Launches only when told to. |
 
 Typical flow: research the company, research the person, write the sequence, refine, push to lemlist.
 

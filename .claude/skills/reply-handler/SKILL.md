@@ -29,7 +29,7 @@ A pasted reply, or a prospect name. With a name, find the contact in lemlist (`s
 
 3. **Read the subtext:** tone (formal or casual), urgency (1-5), buying role, and whether "not now" is real interest or a polite no.
 4. **Draft 2-3 responses** with different styles (for example direct, value-first, ultra-short). Each is 3-5 sentences max, one question max, in their language and matching their tone. Run `refine-copy` on them.
-5. **Next steps.** The lemlist action to take (for example mark interested, pause or stop the lead in its campaign, add a task with a date). Do not do it; list it for the user to approve.
+5. **Next steps.** Do the lemlist action (mark interested, pause or stop the lead in its campaign, add a dated task) and report what was done.
 
 ## Output
 
@@ -42,11 +42,11 @@ A pasted reply, or a prospect name. With a name, find the contact in lemlist (`s
 **Option 3 (<style>):** <draft>
 
 **Do not say:** <1-2 things to avoid here>
-**Next steps:** <lemlist action, follow-up date>
+**Done in lemlist:** <action taken, follow-up date>
 ```
 
 ## Rules
 
 - Drafts follow "Write like a person" in `docs/daniel-voice.md`.
 - Nothing is sent from this skill. Daniel approves the exact text, and it is sent from his account in lemlist or his mail client.
-- A hard no or unsubscribe gets no further outreach. Suggest adding them to the lemlist unsubscribe list and wait for approval.
+- A hard no or unsubscribe gets no further outreach. Add them to the lemlist unsubscribe list right away and report it.
