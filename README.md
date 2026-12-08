@@ -22,7 +22,7 @@ Typical flow: research the company, research the person, write the sequence, ref
 2. Connect the lemlist MCP connector and make sure the team's business context is filled in lemlist (Settings > Business context).
 3. Ask in plain words, for example "research acme.com", "write a VP email sequence for Jane at Acme", or "push this sequence to lemlist".
 
-Rules shared by every skill are in `CLAUDE.md`. Every message is written as Daniel Liszka; how he writes is in `docs/daniel-voice.md`.
+Rules shared by every skill are in `CLAUDE.md`. Every message is written as Daniel Liszka; how he writes is in `docs/daniel-voice.md`. What changes when the reader is C-level is in `docs/c-suite.md`.
 
 ## Credits
 

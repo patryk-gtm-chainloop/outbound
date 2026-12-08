@@ -14,6 +14,8 @@ All campaigns go out as Daniel Liszka, from his LinkedIn profile and his outreac
 - **Daniel has the final approval.** The user's go lets a draft campaign be built in lemlist. Nothing is launched and no reply is sent until Daniel has approved the exact text. Ask whether he has, and say in the output that his approval is pending when he has not.
 - Daniel's one LinkedIn account and his mailboxes are shared by every campaign. Keep lead batches small and never add the same person to two campaigns.
 
+- **C-level readers** (CEO, CTO, CISO, CIO): read `docs/c-suite.md` before researching or writing. It sets a longer first email, the opening, the subject line and the send time for that reader.
+
 ## Which skill to use
 
 | When the request is about | Use | Notes |

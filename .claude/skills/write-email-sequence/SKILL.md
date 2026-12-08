@@ -28,6 +28,8 @@ Ask only for what is missing, in one message.
    | Manager | Team execution, recurring friction | A problem their team lives with weekly | Low-risk look at whether it applies |
    | IC | Daily work, tools, wasted hours | A specific moment in their day | Curiosity, or something they can share upward |
 
+   When the reader is C-level (CEO, CTO, CISO, CIO), read `docs/c-suite.md` first. It changes the length, the opening, the subject line and the send time for that reader.
+
 3. **Plan the arc.** One pain per email, and each email uses a different angle and a different CTA type:
 
    | # | Day | Job | CTA type |
@@ -42,7 +44,7 @@ Ask only for what is missing, in one message.
    - Subject: 2 to 4 words, lowercase, reads like an internal email. Different subject on every email, or `Re:` thread for email 2 if the user prefers threading.
    - Opening line: 10 to 20 words, about them, not a question, does not start with "I", no compliment.
    - Body: short paragraphs that read on a phone, in sentences of mixed length.
-   - Length: email 1 max 90 words; emails 2 and 3 max 110; email 4 max 50.
+   - Length: email 1 max 90 words; emails 2 and 3 max 110; email 4 max 50. For a C-level reader: email 1 is 100 to 150 words, no email is under 50 and none is over 150.
    - Personalization uses lemlist variables: `{{firstName}}`, `{{companyName}}`, plus custom variables such as `{{trigger}}` or `{{icebreaker}}`. List every custom variable used and what goes in it. Never fake personalization for a field that will be empty.
    - Greeting "Hey {{firstName}}," and sign-off "Best," then "Daniel", per the voice file. Neither counts toward the length.
    - When a line depends on a custom variable such as `{{repo}}`, write it with a Liquid fallback so it reads well when the variable is empty: `{% if repo and repo != "" %}Want me to run it on {{repo}}?{% else %}Want me to run it on one of your public repos?{% endif %}`

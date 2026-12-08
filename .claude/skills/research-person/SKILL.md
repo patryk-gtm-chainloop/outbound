@@ -26,6 +26,7 @@ Any of: a LinkedIn URL, pasted profile text, a screenshot or PDF of the profile,
    - Career path: moves, promotions, past employers that are our customers or competitors' customers.
    - Talks, podcasts, articles, GitHub, conference appearances.
    - Shared ground with Daniel, the sender: Bitnami or VMware in their past, open source projects, events he attends (KubeCon, RSAC, Black Hat, Open Source in Finance Forum), mutual connections the user names.
+   - For a C-level person, look hardest for two things, in this order: a person they and Daniel both know, and recent news about their company (an acquisition, quarterly results, a public initiative). See `docs/c-suite.md`. Their university does not count as a signal.
 4a. **Check history with Daniel.** Look in lemlist (`search_contacts`, then `get_inbox_conversation`) and HubSpot for an earlier thread, an existing LinkedIn connection, or a campaign they are already in. If there is one, say so at the top: a second cold touch from the same person reads badly.
 5. **Place them.** Seniority (IC, manager, VP or C-level), function, and buying role (decision maker, champion, influencer, user). Map them to one persona from our business context.
 6. **Pick angles.** Cross the signals with the pains we solve for that persona. Give a primary angle and 2 backups. Each angle names the signal it uses, the pain it points to, and why now.
