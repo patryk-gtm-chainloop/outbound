@@ -18,6 +18,8 @@ The numbers come from Apollo's analysis of 5.36 million sales activities aimed a
 | When it sends | Tuesday to Thursday, 7 to 9 in the morning in the reader's own time zone. Never Friday after 2 in the afternoon, never Monday before 7. | Tuesday 8 to 9 was the best slot (opens up 31%), Wednesday 7 to 8 next (up 28%). Friday after 2 was the worst (down 42%), Monday before 7 nearly as bad (down 41%). |
 | How long to wait | Financial services about 3 days, software about 4, healthcare about a week. Do not read silence as a no before that. Retail can take weeks. | Apollo's reply times for CEOs by industry. |
 
+C-level readers go in their own campaign, separate from practitioners and heads at the same companies, so the length, the subject lines and the send window can differ.
+
 ## What does not change
 
 - Daniel's voice, the greeting and the sign-off, and every rule in "Write like a person" in `docs/daniel-voice.md`.
