@@ -1,6 +1,6 @@
 ---
 name: reply-handler
-description: Use when a prospect replies to outreach. Classifies the reply (interested, soft interest, objection, not now, wrong person, question, hard no, out of office), reads what they really mean, and drafts 2-3 short responses plus the next step. Reads the thread from the lemlist inbox or from pasted text. Say "handle this reply" or "what do I answer <name>".
+description: Use when a prospect replies to outreach. Classifies the reply (interested, soft interest, objection, not now, wrong person, question, hard no, out of office), reads what they really mean, and drafts 2-3 short responses plus the next step. Reads the thread from the lemlist inbox or from pasted text. Say "handle this reply" or "what do I answer" plus the name.
 ---
 
 # Reply handler

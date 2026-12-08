@@ -1,6 +1,6 @@
 ---
 name: write-linkedin-sequence
-description: Use to write a LinkedIn outreach sequence for a prospect or persona. Writes the connection request note, the first DM after they accept, and the follow-up DM in two versions (they replied, or no reply). Optional engagement touch before the invite. Say "write a LinkedIn sequence for <person>" or "connection note for <LinkedIn URL>".
+description: Use to write a LinkedIn outreach sequence for a prospect or persona. Writes the connection request note, the first DM after they accept, and the follow-up DM in two versions (they replied, or no reply). Optional engagement touch before the invite. Say "write a LinkedIn sequence for" plus a person or "connection note for" plus a LinkedIn URL.
 ---
 
 # Write LinkedIn sequence

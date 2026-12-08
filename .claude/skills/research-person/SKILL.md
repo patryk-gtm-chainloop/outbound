@@ -1,6 +1,6 @@
 ---
 name: research-person
-description: Use to research one prospect before writing to them. Takes a LinkedIn URL, pasted profile, or name plus company and returns their role, priorities, public signals, and the strongest outreach angle with two backups. Say "research this person", "find an angle for <LinkedIn URL>".
+description: Use to research one prospect before writing to them. Takes a LinkedIn URL, pasted profile, or name plus company and returns their role, priorities, public signals, and the strongest outreach angle with two backups. Say "research this person", "find an angle for" plus a LinkedIn URL.
 ---
 
 # Research person

@@ -22,6 +22,14 @@ Typical flow: research the company, research the person, write the sequence, ref
 2. Connect the lemlist MCP connector and make sure the team's business context is filled in lemlist (Settings > Business context).
 3. Ask in plain words, for example "research acme.com", "write a VP email sequence for Jane at Acme", or "push this sequence to lemlist".
 
+4. To use the skills on claude.ai, build the plugin and upload the zip it prints:
+
+   ```bash
+   python3 scripts/build_plugin.py
+   ```
+
+   The zip lands in `dist/`. Bump `version` in `.claude-plugin/plugin.json` before each rebuild. The source stays in `.claude/skills/` and `docs/`; never edit the zip.
+
 Rules shared by every skill are in `CLAUDE.md`. Every message is written as Daniel Liszka; how he writes is in `docs/daniel-voice.md`. What changes when the reader is C-level is in `docs/c-suite.md`.
 
 ## Credits

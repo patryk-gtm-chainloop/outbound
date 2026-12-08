@@ -1,6 +1,6 @@
 ---
 name: write-email-sequence
-description: Use to write a cold email sequence for a prospect or a persona. Writes a 4-email sequence (first touch, two follow-ups with new angles, a short breakup), tuned to IC, manager or VP buyers, with lemlist variables. Also writes a single first-touch email or one follow-up on request. Say "write an email sequence for <person>" or "write a VP sequence for <persona>".
+description: Use to write a cold email sequence for a prospect or a persona. Writes a 4-email sequence (first touch, two follow-ups with new angles, a short breakup), tuned to IC, manager or VP buyers, with lemlist variables. Also writes a single first-touch email or one follow-up on request. Say "write an email sequence for" plus a person or "write a VP sequence for" plus a persona.
 ---
 
 # Write email sequence
