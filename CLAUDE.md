@@ -14,7 +14,7 @@ All campaigns go out as Daniel Liszka, from his LinkedIn profile and his outreac
 - **Daniel has the final approval.** A draft campaign can be built in lemlist before he has approved. Nothing is launched and no reply is sent until Daniel has approved the exact text. Ask whether he has, and say in the output that his approval is pending when he has not.
 - Daniel's one LinkedIn account and his mailboxes are shared by every campaign. Keep lead batches small and never add the same person to two campaigns.
 
-- **C-level readers** (CEO, CTO, CISO, CIO): read `docs/c-suite.md` before researching or writing. It sets a longer first email, the opening, the subject line and the send time for that reader.
+- **C-level readers** (CEO, CTO, CISO, CIO): read `docs/c-suite.md` before researching or writing. It sets the opening, the subject line, the number of follow-ups and the send time for that reader.
 
 ## Which skill to use
 
@@ -23,7 +23,7 @@ All campaigns go out as Daniel Liszka, from his LinkedIn profile and his outreac
 | A company: "research X", "is X a fit", a domain or company name | `research-company` | Check HubSpot first. Stop if the company is a customer or has an open deal, and say so. |
 | A person: a LinkedIn URL, a name plus company, "find an angle for" | `research-person` | Run `research-company` first if there is no brief for their company yet. |
 | Cold emails: a sequence, a first touch, a follow-up | `write-email-sequence` | Needs an angle. If there is no research in the conversation, research first. |
-| LinkedIn: connection note, DMs, a LinkedIn sequence | `write-linkedin-sequence` | Same as above. |
+| LinkedIn: connection note, messages, a LinkedIn sequence | `write-linkedin-sequence` | Same as above. |
 | Any outreach text, written here or pasted: "refine", "audit", "unslop" | `refine-copy` | Always the last pass before copy is shown, including copy written outside the writing skills. |
 | A prospect replied | `reply-handler` | Drafts the reply and never sends it. Does the lemlist follow-up action and reports it. |
 | Putting a sequence or leads into lemlist | `push-to-lemlist` | Builds without asking, launches only when told to. See lemlist rules below. |

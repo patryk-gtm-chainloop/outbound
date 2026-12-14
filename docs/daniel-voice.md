@@ -12,7 +12,7 @@ Built from his LinkedIn posts and his lemlist campaigns of November and December
 
 ## How he writes
 
-1. **Opens with a plain statement of fact.** "Git tells you what changed. It can't tell you how the agent decided to change it."
+1. **Opens with a plain statement of fact** in his posts. "Git tells you what changed. It can't tell you how the agent decided to change it." In outreach the first line is a question, see "The first line" below.
 2. **Lets a sentence run with a comma when that is how he would say it.** "Keep the AI sessions, and you learn. Throw them away, and you learn nothing."
 3. **Speaks from his own code.** "We ran this on Chainloop first." "A number from our own repo." The proof is something the team did, with the number.
 4. **Names the reader he means.** "Worth reading if you run an AppSec program and your scanners only find known CVEs."
@@ -36,11 +36,21 @@ These rules come from the user and apply to every message. `refine-copy` checks 
 6. **Simple words.** Pick the word he would use in conversation: "use" over "utilize", "help" over "facilitate", "about" over "regarding", "so" over "therefore". No elegant word where a plain one sounds more natural.
 7. **Capital letters only where they belong.** The start of a sentence, names of people, companies and products, and real abbreviations. No title case in subject lines or headings, no capitalized concepts ("software supply chain", not "Software Supply Chain"), no words in all capitals for emphasis. Write a project or bug name the way its community writes it, without inventing capitals in the middle: Java4shell or openjdk, never "Java4Shell".
 
+## The first line
+
+Set by the user in December 2026. The full pattern, with approved examples, is in `write-email-sequence` and `write-linkedin-sequence`.
+
+- The first email and the first LinkedIn message open on a question about a concrete moment where the reader's problem shows up, tied to one researched fact about their company.
+- Never tell them what they already know about themselves: not their title, their team or who their customers are.
+- No assumptions about how they work today. Ask, or speak from our own experience: "We've found that proof is hard to pull together after the fact."
+- No "I'm writing because", "I read", "I saw", "I noticed".
+- The connection note is the exception. It states one true fact about their company and asks nothing.
+
 ## Register (the warmer one, chosen December 2026)
 
 | Element | Email | LinkedIn |
 |---|---|---|
-| Greeting | "Hey {{firstName}}," | Invite and later messages: "{{firstName}}, ..." or "Hey {{firstName}},". The first message after accept starts on the finding, never on "Thanks for connecting". |
+| Greeting | "Hey {{firstName}}," | Connection note: "{{firstName}}, ...". Messages have no greeting line. The first message after accept starts on the question, never on "Thanks for connecting". |
 | Sign-off | "Best," then "Daniel" on the next line. No title, no company, no signature block. | None |
 | Exclamation marks | At most one per message, and only on a warm line (a thanks or a greeting). Never on a claim or an ask. | Same |
 | Breakup | "Last one from me, I promise. If it's not for you, no worries at all." Then one easy way out: his calendar, or "who owns this on your team?" | Same |
@@ -49,10 +59,11 @@ No emojis, no hashtags, no bold or bullet lists inside a message.
 
 ## The ask
 
-- **Booking link:** https://calendly.com/danlishka. Offer it with a second option: "or send me a few times that work".
-- **When the offer is a piece of work on their public code** (the security context motion), the ask may name 15 minutes from the first LinkedIn message or the second email: "Happy to show you how it worked on ours, takes 15 minutes."
-- **In every other motion,** the first touch asks for a reply (one question, or an offer to send something). The 15 to 20 minute ask comes in email 3 or as soon as they reply.
-- Never "a demo", never "pick your brain", never "hop on a quick call".
+- **Two options, one short question.** The first email, the follow-up and the first LinkedIn message offer two ways to get value and end on a short question: "Want me to?", "Which is easier?", "What works?" One option needs no meeting (run it on one of their repos and send what we find, send a sample or a use case). The other may be 15 minutes. This is one ask.
+- **Fit the offer to the segment.** Do not reuse one closing line across segments.
+- **Booking link:** https://calendly.com/danlishka. It comes in email 3 or as soon as they reply, with a second option: "or send me a few times that work".
+- Never the word "free", and avoid "now" and other spam words. "Happy to run it on one of your repos" already says it.
+- "Show you in 15 minutes", never "a demo", never "pick your brain", never "hop on a quick call".
 
 ## What he does not sound like
 

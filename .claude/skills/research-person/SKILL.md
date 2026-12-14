@@ -45,7 +45,7 @@ Any of: a LinkedIn URL, pasted profile text, a screenshot or PDF of the profile,
 
 ## Angles
 1. **Primary:** <angle>. Signal: <...>. Pain: <...>. Why now: <...>.
-   Opening line idea: "<10-20 words, no question, no "I">"
+   Opening question idea: "<one question about a concrete moment where the problem shows up for them, tied to a fact about their company>"
 2. **Backup:** ...
 3. **Backup:** ...
 
