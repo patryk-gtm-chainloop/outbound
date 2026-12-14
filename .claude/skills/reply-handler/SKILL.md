@@ -28,7 +28,7 @@ A pasted reply, or a prospect name. With a name, find the contact in lemlist (`s
    | Out of office | Auto-reply | No reply. Note the return date and any named alternate contact. |
 
 3. **Read the subtext:** tone (formal or casual), urgency (1-5), buying role, and whether "not now" is real interest or a polite no.
-4. **Draft 2-3 responses** with different styles (for example direct, value-first, ultra-short). Each is 3-5 sentences max, one question max, in their language and matching their tone. Run `refine-copy` on them.
+4. **Draft 2-3 responses** with different styles (for example direct, value-first, ultra-short). Each is 3-5 sentences max, one question max, in their language and matching their tone. Run `refine-copy` on them (message type: reply) and show only the refined drafts. When the user edits an option or asks for a change, run `refine-copy` again on the new text before showing it.
 5. **Next steps.** Do the lemlist action (mark interested, pause or stop the lead in its campaign, add a dated task) and report what was done.
 
 ## Output
@@ -47,6 +47,6 @@ A pasted reply, or a prospect name. With a name, find the contact in lemlist (`s
 
 ## Rules
 
-- Drafts follow "Write like a person" in `docs/daniel-voice.md`.
+- Drafts follow "Write like a person" in `docs/daniel-voice.md`, and no draft is shown or handed over for sending before it has passed `refine-copy` since its last edit. This holds for email and LinkedIn replies alike.
 - Nothing is sent from this skill. Daniel approves the exact text, and it is sent from his account in lemlist or his mail client.
 - A hard no or unsubscribe gets no further outreach. Add them to the lemlist unsubscribe list right away and report it.

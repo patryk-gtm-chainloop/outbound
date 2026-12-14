@@ -1,6 +1,6 @@
 ---
 name: refine-copy
-description: Use to audit and fix any outreach copy, such as cold emails, follow-ups, LinkedIn notes and DMs, whole sequences. Runs a pass/fail checklist (length, opener, ask, subject, jargon, flattery, fake personalization, assumptions, AI tells, staging, dashes), quotes what fails, and rewrites only the failing parts. The writing skills run it as their last step. Say "refine this", "audit this email", or "unslop this".
+description: Use to audit and fix any outreach copy, such as cold emails, follow-ups, LinkedIn notes and DMs, whole sequences. Runs a pass/fail checklist (length, opener, ask, subject, jargon, flattery, fake personalization, assumptions, AI tells, staging, dashes), quotes what fails, and rewrites only the failing parts. The writing skills, reply-handler and push-to-lemlist run it as their last step, and it runs again after every edit. Say "refine this", "audit this email", or "unslop this".
 ---
 
 # Refine copy
@@ -11,6 +11,7 @@ Audit first, then rewrite. Do not ask for context before the audit; infer it fro
 
 0. **Read `docs/daniel-voice.md`.** The copy goes out as Daniel unless the user says otherwise. The checks for length, opener, ask and subject follow the pattern in `write-email-sequence` and `write-linkedin-sequence`, set by the user in December 2026.
 1. **Identify each message type:** email 1, follow-up (email 2), email 3, breakup, connection note, LinkedIn message 1, LinkedIn message 2, reply.
+1a. **Fill the variables.** When the copy uses custom variables and lead values exist, audit the message with the values filled in, for each lead or, with many leads, the longest and the shortest. A value is copy too: checks 1, 6 and 8 to 12c apply to it. Fix a failing value in the lead table, or hold the lead back.
 2. **Run the checklist** on each message. Mark pass or fail; for each fail, quote the exact words.
 
    | # | Check | Rule |
@@ -53,5 +54,7 @@ Fails:
 ```
 
 When another skill calls this as its last step, show only the refined messages and a one-line note of what changed.
+
+End with one line on Daniel's approval: approved, or pending until he approves the exact text.
 
 Checks 9a and 12 adapt patterns from the humanizer skill by Siqi Chen (github.com/blader/humanizer, MIT license), cut down to what applies to short outreach copy.

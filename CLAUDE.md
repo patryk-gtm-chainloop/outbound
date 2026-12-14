@@ -30,8 +30,11 @@ All campaigns go out as Daniel Liszka, from his LinkedIn profile and his outreac
 
 A request that spans several rows runs them in order: `research-company` -> `research-person` -> `write-linkedin-sequence` and `write-email-sequence` -> `refine-copy` -> `push-to-lemlist`. The default campaign is one flow with both channels: a LinkedIn invite, messages if it is accepted, emails if it is not. Use the skill even when the request does not name it. Do not write research briefs or outreach copy freehand.
 
+In the claude.ai plugin these skills are named `outbound:<name>`, and a bare name such as `refine-copy` means that skill. For this work use only them, even when another skill or tool looks close: not `br:sales-outreach`, `br:sales-research`, `br:mkt-unslop` or `br:mkt-content`, and not the copy writers of Apollo or lemlist (Apollo sequence drafting, lemlist AI variables or step personalization). Inbound demo requests stay with `br:sales-inbound`, and its draft reply goes through `refine-copy` like any other copy.
+
 ## Rules for every skill
 
+- **Humanize before anything is shown, pushed or sent.** Every text a prospect will read passes `refine-copy` first, whichever skill or tool wrote it: emails and subjects, LinkedIn notes and messages, replies, and the custom variable values that fill them. After any change, by the user or by you, run `refine-copy` again on the changed message. Never show copy as final, push it to lemlist or hand it over for sending until it has passed since its last edit.
 - **One angle per message.** Never stack two pains or two asks.
 - **Never invent facts.** Proof points, customer names and numbers come only from the business context or the user. Mark each claim about a prospect as verified (with its source) or inferred.
 - **lemlist:** work without asking and report what changed afterwards. This covers building campaigns, editing steps, updating and adding leads, and enrichment. NEVER launch a campaign without my explicit say. Still ask before: adding leads to a campaign that is already running, sending a one-off message or reply from the inbox, permanent deletes, and purchases.

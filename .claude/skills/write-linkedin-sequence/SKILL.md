@@ -19,7 +19,7 @@ Same as `write-email-sequence`: who (a person or a segment) and the researched f
 2. **Write the three touches** below.
 3. **Check the note length** with real values filled in.
 4. **Run the self-check** and fix every miss before showing the draft.
-5. **Run `refine-copy`.** An opening question in message 1 passes, and so does a two-option offer.
+5. **Run `refine-copy`**, and again on any message the user asks to change, before showing the new version. An opening question in message 1 passes, and so does a two-option offer.
 
 ## The touches
 

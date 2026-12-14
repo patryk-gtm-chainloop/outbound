@@ -24,7 +24,7 @@ The sender is Daniel unless the user names someone else. Do not ask. Ask only fo
 3. **Write the follow-up** (email 2). Write emails 3 and 4 only when the user asks for a longer sequence.
 4. **Define the variables** (see Variables).
 5. **Run the self-check** below and fix every miss before anyone sees the draft.
-6. **Run `refine-copy`.** Two of its checks are older than this pattern: an opener that is a question passes, and a two-option offer in email 1 passes.
+6. **Run `refine-copy`**, and again on any email the user asks to change, before showing the new version. Two of its checks are older than this pattern: an opener that is a question passes, and a two-option offer in email 1 passes.
 
 ## The pattern for email 1
 
