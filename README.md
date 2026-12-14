@@ -8,8 +8,8 @@ A small set of Claude skills to research prospects and write outbound emails and
 |---|---|
 | `research-company` | Turn a company name or domain into an account brief: triggers, likely pains, fit, who to target |
 | `research-person` | Turn a LinkedIn profile or name into the best outreach angle plus two backups |
-| `write-email-sequence` | Write a 4-email cold sequence tuned to IC, manager or VP buyers |
-| `write-linkedin-sequence` | Write a connection note and the DMs that follow acceptance |
+| `write-email-sequence` | Write a first email that opens on a pain-led question and a follow-up that shares a resource, with later emails on request |
+| `write-linkedin-sequence` | Write a connection note, a first message that opens on a pain-led question and a follow-up that shares a resource |
 | `refine-copy` | Audit any email or DM against a checklist and rewrite what fails |
 | `reply-handler` | Classify a prospect reply and draft the answer |
 | `push-to-lemlist` | A draft lemlist campaign from approved copy. Launches only when told to. |
