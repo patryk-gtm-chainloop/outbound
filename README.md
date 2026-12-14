@@ -30,7 +30,7 @@ Typical flow: research the company, research the person, write the sequence, ref
 
    The zip lands in `dist/`. Bump `version` in `.claude-plugin/plugin.json` before each rebuild. The source stays in `.claude/skills/` and `docs/`; never edit the zip.
 
-Rules shared by every skill are in `CLAUDE.md`. Every message is written as Daniel Liszka; how he writes is in `docs/daniel-voice.md`. What changes when the reader is C-level is in `docs/c-suite.md`.
+Rules shared by every skill are in `CLAUDE.md`; the plugin build ships them in every skill as `references/outbound-rules.md`. Every message is written as Daniel Liszka; how he writes is in `docs/daniel-voice.md`. What changes when the reader is C-level is in `docs/c-suite.md`.
 
 ## Credits
 
